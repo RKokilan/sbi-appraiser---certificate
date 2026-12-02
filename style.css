@@ -1,0 +1,332 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+}
+
+body {
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.controls {
+  margin-bottom: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 210mm;
+}
+
+button {
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 9px 15px;
+  transition: opacity 0.2s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.btn-green { background-color: #0b6e4f; }
+.btn-red { background-color: #d92b2b; }
+.btn-blue { background-color: #1d4ed8; }
+
+.btn-dark {
+  background-color: #374151;
+  font-size: 11px;
+  padding: 4px 8px;
+}
+
+.page-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.certificate-page {
+  background: #fff;
+  width: 100%;
+  max-width: 210mm;
+  min-height: 297mm;
+  padding: 15mm 16mm;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.14);
+  color: #000;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+h1 {
+  text-align: center;
+  font-size: 19px;
+  font-weight: 900;
+  margin: 0 0 18px 0;
+  letter-spacing: 0.5px;
+}
+
+.header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 14px;
+}
+
+.branch-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 3px;
+  margin-top: 2px;
+}
+
+input[type="text"],
+input[type="number"] {
+  border: none;
+  border-bottom: 1.5px dotted #000;
+  background: transparent;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #000;
+  padding: 2px 3px;
+  outline: none;
+}
+
+input:not([readonly]):focus {
+  background-color: #eef6ff;
+  border-bottom: 1.5px solid #1d4ed8;
+}
+
+.declaration-top p {
+  margin: 4px 0 12px 0;
+  text-align: justify;
+  line-height: 1.9;
+  font-weight: 700;
+}
+
+.rates-section {
+  margin-bottom: 12px;
+}
+
+.rates-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-weight: 800;
+}
+
+.rates-row input {
+  width: 68px;
+  text-align: center;
+  font-weight: 800;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  margin-bottom: 14px;
+}
+
+table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1.2px solid #000;
+  padding: 5px;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+th {
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+td input {
+  width: 100%;
+  border-bottom: none;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.desc-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.desc-wrapper input {
+  text-align: left;
+  flex: 1;
+  min-width: 105px;
+}
+
+.row-btns {
+  display: flex;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.row-btns button {
+  padding: 2px 6px;
+  font-size: 11px;
+  border-radius: 2px;
+}
+
+tfoot td {
+  font-weight: 800;
+  height: 30px;
+}
+
+.total-desc-cell {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 15px 0 25px;
+}
+
+.declaration-bottom {
+  text-align: justify;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.45;
+  margin-bottom: 18px;
+}
+
+.footer-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.place-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 3px;
+}
+
+.borrower-sign {
+  margin-top: 55px;
+  font-weight: 800;
+}
+
+.footer-right {
+  padding-right: 25px;
+  font-weight: 800;
+}
+
+/* Tablet & Mobile Responsive Styles */
+@media screen and (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  .certificate-page {
+    padding: 16px;
+    min-height: auto;
+  }
+
+  .header-section {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .account-details {
+    width: 100%;
+    margin-top: 8px;
+  }
+
+  .declaration-top input {
+    width: 100% !important;
+    max-width: 240px;
+  }
+
+  .footer-section {
+    flex-direction: column;
+  }
+
+  .footer-right {
+    margin-top: 25px;
+    text-align: right;
+    padding-right: 0;
+  }
+
+  .borrower-sign {
+    margin-top: 30px;
+  }
+}
+
+/* Print Layout */
+@page {
+  size: A4 portrait;
+  margin: 8mm;
+}
+
+@media print {
+  body {
+    background: none;
+    padding: 0;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .certificate-page {
+    box-shadow: none;
+    max-width: 100%;
+    width: 100%;
+    min-height: auto;
+    padding: 4mm 8mm;
+  }
+  .table-responsive {
+    overflow: visible;
+  }
+  table {
+    min-width: 100%;
+  }
+
+  input::placeholder {
+    color: transparent !important;
+    opacity: 0 !important;
+  }
+  input::-webkit-input-placeholder {
+    color: transparent !important;
+  }
+
+  .declaration-top input,
+  .account-details input,
+  .footer-left input[id="footerDate"] {
+    border-bottom: 1.5px dotted #000 !important;
+  }
+
+  .branch-line input,
+  .rates-row input,
+  .place-line input,
+  td input {
+    border-bottom: none !important;
+  }
+
+  input::-webkit-calendar-picker-indicator {
+    display: none !important;
+  }
+}
